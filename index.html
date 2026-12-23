@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Modla, diseño de mobiliario</title>
+<meta name="description" content="Muebles modulares de melamina RH a medida en Santo Domingo, Ecuador. Diseña tu closet, cocina, escritorio o centro de TV en 3D y conoce su precio estimado.">
+<meta property="og:title" content="Modla, diseño de mobiliario">
+<meta property="og:description" content="Diseña tu mueble a medida en 3D y cotízalo en minutos.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_EC">
+<meta name="theme-color" content="#ee6015">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/favicon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--org:#ee6015;--org2:#f77f3a;--osc:#b03c05;--ink:#2a160d;--cafe:#472a1b;--crema:#f7f1ea;--linea:#e2d6c8;--gris:#62554a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 Outfit,Montserrat,system-ui,sans-serif;overflow-x:clip}
+.b{padding:clamp(48px,7vw,96px) max(5vw,16px,calc(50vw - 620px))}
+h1,h2,h3,p,ul,figure{margin:0}
+h2{font-size:clamp(32px,4.6vw,50px);line-height:1.05;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+h2+p{margin-top:14px;max-width:60ch;color:var(--gris)}
+h3{font-size:21px;font-weight:600;line-height:1.2}
+img{max-width:100%;display:block}canvas{display:block;width:100%;touch-action:pan-y;cursor:grab}
+a{color:inherit}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:10px 24px;border:0;border-radius:99px;background:var(--org);color:var(--ink);font-weight:600;text-decoration:none;text-align:center}
+.btn:hover{background:var(--org2)}.btn.o{background:none;box-shadow:inset 0 0 0 2px currentColor}.btn.o:hover{background:#0000000f}.btn svg{flex:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.sw{display:flex;flex-wrap:wrap;gap:4px}.sw button{width:44px;height:44px;padding:6px;border:0;background:none;border-radius:50%}
+.sw i{display:block;width:100%;height:100%;border-radius:50%;box-shadow:inset 0 0 0 1px #0003}.sw [aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--org)}
+.nota{font-size:14px;color:var(--gris)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="m" viewBox="176 106 386 270"><path fill="#ee6015" d="M278.5 115.8Q283 108 292.0 108.0L448.0 108.0Q457 108 461.4 115.9L509.6 203.1Q514 211 509.5 218.8L432.5 354.2Q428 362 423.5 354.2L373.5 268.8Q369 261 364.5 268.8L314.5 354.2Q310 362 305.5 354.2L228.5 218.8Q224 211 228.5 203.2z"/><path fill="#e04b0d" d="M288 108H452L369 261z"/><path fill="#472a1b" d="M211.5 235.8Q216 228 220.4 235.8L293.6 366.2Q298 374 289.0 374.0L231.0 374.0Q222 374 217.7 366.1L182.3 300.9Q178 293 182.5 285.2z"/><path fill="#3a1b10" d="M262 308 294 367Q298 374 290 374H231Q224 374 226 370z"/><path fill="#ee6015" d="M517.6 235.8Q522 228 526.5 235.8L555.5 285.2Q560 293 555.7 300.9L520.3 366.1Q516 374 507.0 374.0L449.0 374.0Q440 374 444.4 366.2z"/><path fill="#de4c0e" d="M476 308 444 367Q440 374 448 374H507Q514 374 512 370z"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 21l1.6-4.8A9 9 0 1 1 8 19.600z"/><path fill="currentColor" d="M8.500 7.500c.9-.8 1.500 0 2.200 1.700.2.600-.7 1-.6 1.500.5 1.200 1.800 2.300 3 2.700.6.100 1-1 1.500-.8 1.700.7 2.400 1.200 1.700 2.100-2.600 3-9.800-4-7.800-7.200z"/></symbol></svg>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--linea);display:flex;align-items:center;gap:clamp(12px,2.500vw,32px);padding:10px max(5vw,16px,calc(50vw - 620px))}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:27px;letter-spacing:-.02em;line-height:1}.logo{flex:none}
+nav{display:flex;gap:clamp(12px,2vw,28px);margin-left:auto;font-weight:500;font-size:16px}nav a{text-decoration:none;padding:10px 0;white-space:nowrap}nav a:hover{text-decoration:underline;text-decoration-color:var(--org);text-decoration-thickness:3px;text-underline-offset:6px}
+header .btn{min-height:44px;padding:8px 18px;font-size:16px;white-space:nowrap}
+@media(max-width:900px){nav{display:none}header .btn{margin-left:auto}}
+.hero{background:var(--crema);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:0 24px;padding-block:0;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(38px,5.200vw,66px);line-height:1.02;letter-spacing:-.03em;font-weight:600;text-wrap:balance}
+.hero p{margin:20px 0 28px;font-size:19px;max-width:40ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.esc{position:relative;height:clamp(400px,62vw,660px)}
+.esc>svg{position:absolute;left:50%;top:5%;width:104%;height:78%;transform:translateX(-50%)}
+.esc canvas{position:absolute;inset:0;height:calc(100% - 72px)}
+.esc>div{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);background:#fff;border-radius:18px;padding:8px 14px;display:flex;align-items:center;gap:12px;font-size:14px;line-height:1.25;width:max-content;max-width:100%}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);padding-top:32px}.esc{height:420px}.esc>div{flex-direction:column;gap:0;padding:6px 10px}.esc>div br{display:none}.esc .sw{flex-wrap:nowrap}.esc canvas{height:calc(100% - 92px)}}
+</style>
+<header>
+<a class="logo" href="#inicio"><img src="img/icono-modla.png" alt="" width="58" height="41"><img src="img/nombre-modla.png" alt="Modla, inicio" width="109" height="32"></a>
+<nav aria-label="Principal"><a href="#muebles">Muebles</a><a href="#trabajos">Trabajos</a><a href="#cotizador">Cotizador</a><a href="#por-dentro">Por dentro</a><a href="#ideas">Ideas</a><a href="#contacto">Contacto</a></nav>
+<a class="btn" href="#cotizador">Cotizar</a>
+</header>
+<main>
+<section class="b hero" id="inicio">
+<div><h1>Muebles modulares hechos a la medida de tu espacio</h1>
+<p>Elige un mueble, ajusta sus medidas y míralo en 3D. En Modla lo fabricamos en melamina RH y lo instalamos por ti.</p>
+<div class="ctas"><a class="btn" href="#cotizador">Diseñar y cotizar</a><a class="btn o" href="#trabajos">Ver trabajos</a></div></div>
+<div class="esc"><svg aria-hidden="true"><use href="#m"/></svg><canvas id="c-hero" role="img" aria-label="Closet modular en 3D que gira y abre sus puertas"></canvas>
+<div><span class="sw" id="sw-hero"></span><span>Arrastra para girar. <br>Toca para abrir.</span></div></div>
+</section>
+
+<style>
+.gm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 20px;margin-top:36px}
+.gm canvas{height:clamp(200px,25vw,320px);background:var(--crema);border-radius:6px}
+.gm article{display:flex;flex-direction:column;gap:6px}.gm h3{margin-top:10px}.gm p{color:var(--gris);font-size:16px}
+.gm b{font-size:24px;font-weight:600}.gm small{font-size:14px;color:var(--gris);font-weight:400}
+.gm .pie{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;margin-top:auto}.gm .btn{min-height:44px;padding:6px 18px;font-size:16px}
+@media(max-width:860px){.gm{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.gm{grid-template-columns:minmax(0,1fr)}.gm canvas{height:250px}}
+</style>
+<section class="b" id="muebles"><h2>¿Qué mueble necesitas?</h2><p>Todos se fabrican a medida. Cambia el color o toca el mueble para ver su interior.</p>
+<div class="gm" id="grid"></div></section>
+
+<style>
+#trabajos{background:var(--cafe);color:#fff}#trabajos h2+p{color:#ecd9ca}
+.tr{display:grid;grid-template-columns:minmax(0,1.150fr) minmax(0,1fr);gap:28px;margin-top:36px;align-items:stretch}
+.cmp{position:relative;aspect-ratio:382/398;overflow:hidden;border-radius:6px;background:#888}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.cmp img+img{clip-path:inset(0 0 0 var(--x,50%))}
+.cmp::after{content:"";position:absolute;top:0;bottom:0;left:var(--x,50%);width:4px;margin-left:-2px;background:var(--org)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:3;touch-action:pan-y}
+.cmp u{position:absolute;z-index:2;top:50%;left:var(--x,50%);width:52px;height:52px;margin:-26px;border-radius:50%;background:var(--org);display:grid;place-items:center}
+.cmp:has(:focus-visible){outline:3px solid #fff;outline-offset:3px}
+.cmp span,.par span{position:absolute;bottom:12px;left:12px;background:#fff;color:var(--ink);border-radius:99px;padding:3px 13px;font-size:14px;font-weight:500}.cmp span+span{left:auto;right:12px}
+figcaption{margin-top:12px;color:#ecd9ca;font-size:16px}figcaption b{color:#fff;font-weight:600;display:block;font-size:19px}
+.pares{display:grid;gap:24px;align-content:space-between}.par{display:grid;grid-template-columns:1fr 1fr;gap:4px}.par div{position:relative}.par img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px}
+.fotos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}.fotos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
+@media(max-width:760px){.tr{grid-template-columns:minmax(0,1fr)}.fotos{grid-template-columns:1fr 1fr}}
+</style>
+<section class="b" id="trabajos"><h2>Del diseño 3D al mueble instalado</h2><p>Primero apruebas el modelo en 3D y después lo fabricamos. Desliza la barra para comparar.</p>
+<div class="tr"><figure><div class="cmp" id="cmp"><img src="img/cocina-3d.jpg" alt="Diseño 3D de una cocina en L"><img src="img/cocina-real.jpg" alt="La misma cocina fabricada e instalada"><u aria-hidden="true"><svg width="26" height="16" fill="none" stroke="#2a160d" stroke-width="2.500"><path d="M8 2 2 8l6 6M18 2l6 6-6 6"/></svg></u><span>Diseño 3D</span><span>Resultado final</span><input id="cmp-r" type="range" min="0" max="100" value="50" aria-label="Comparar diseño 3D y resultado final"></div><figcaption><b>Cocina en L</b>Muebles altos y bajos, cajonera y repisas de esquina.</figcaption></figure>
+<div class="pares"><figure><div class="par"><div><img src="img/repisa-3d.jpg" alt="Diseño 3D de repisa con luz LED"><span>Diseño 3D</span></div><div><img src="img/repisa-real.jpg" alt="Repisa con luz LED instalada" style="object-position:50% 20%"><span>Resultado final</span></div></div><figcaption><b>Repisa decorativa LED</b>Fondo de listones y luz bajo cada estante.</figcaption></figure>
+<figure><div class="par"><div><img src="img/zapatera-3d.jpg" alt="Diseño 3D de zapatera"><span>Diseño 3D</span></div><div><img src="img/zapatera-real.jpg" alt="Zapatera terminada"><span>Resultado final</span></div></div><figcaption><b>Zapatera organizadora</b>Puertas y cajones en un solo módulo.</figcaption></figure></div></div>
+<div class="fotos"><figure><img src="img/closet-a.jpg" alt="Closet de melamina tono roble visto de lado"><figcaption>Closet con altillo</figcaption></figure><figure><img src="img/closet-b.jpg" alt="Closet con cajonera de cinco cajones"><figcaption>Closet con cajonera</figcaption></figure><figure><img src="img/oficina-a.jpg" alt="Escritorio con vitrina e iluminación"><figcaption>Escritorio con vitrina</figcaption></figure><figure><img src="img/oficina-b.jpg" alt="Armario modular de oficina"><figcaption>Armario de oficina</figcaption></figure></div></section>
+
+<style>
+#cotizador{background:var(--crema)}
+.q{display:grid;grid-template-columns:minmax(0,1.050fr) minmax(0,1fr);gap:0;margin-top:34px;background:#fff;border-radius:10px;align-items:start}
+.vis{position:sticky;top:76px;background:#efe4d7;border-radius:10px 0 0 10px;align-self:stretch;max-height:calc(100vh - 90px);display:flex;flex-direction:column}
+.vis canvas{height:clamp(300px,46vw,560px);flex:1}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;padding:12px}.ctl button{min-height:44px;padding:6px 16px;border-radius:99px;border:0;background:#fff;font-size:15px;font-weight:500}.ctl [aria-pressed=true]{background:var(--ink);color:#fff}
+.pan{padding:clamp(16px,2.400vw,32px);display:flex;flex-direction:column;min-height:640px}
+.pasos{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-bottom:26px}
+.pasos button{border:0;background:none;padding:10px 0 0;border-top:5px solid var(--linea);font-size:14px;min-height:44px;text-align:left;color:var(--gris)}.pasos .ya{border-color:var(--org)}.pasos [aria-current]{color:var(--ink);font-weight:600}
+.pan h3{font-size:26px;margin-bottom:6px;outline:0}.pan h3+p{color:var(--gris);margin-bottom:20px}
+.op{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.op button{border:2px solid var(--linea);background:#fff;border-radius:8px;padding:12px;min-height:64px;text-align:left;font-weight:500;line-height:1.25;display:flex;align-items:center;gap:12px}.op button svg{flex:none;width:44px;height:44px;stroke:var(--ink);fill:none;stroke-width:2}
+.op button:hover{border-color:var(--org2)}.op [aria-pressed=true]{border-color:var(--org);background:#fff3ea}.op small{display:block;font-weight:400;font-size:14px;color:var(--gris)}
+.op.t3{grid-template-columns:repeat(3,minmax(0,1fr))}.op.t3 button{padding:10px;justify-content:center;text-align:center;flex-direction:column;gap:0}
+.cam{margin-top:20px}.cam>label,.cam>b{font-weight:600;display:block}.fila{display:flex;align-items:center;gap:8px;margin-top:4px}
+.fila input[type=range]{flex:1;accent-color:var(--org);height:44px}
+.rd{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--linea);background:#fff;font-size:22px;line-height:1}.rd:hover{border-color:var(--org)}.rd:disabled{opacity:.35;cursor:default}
+.num{width:74px;height:44px;text-align:center;border:2px solid var(--linea);border-radius:8px;font-weight:600;background:#fff}
+.st{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--linea)}.st>span{flex:1;line-height:1.3;font-weight:500}.st small{display:block;font-size:14px;color:var(--gris);font-weight:400}.st output{width:32px;text-align:center;font-size:20px;font-weight:600}
+.sn{width:58px;height:44px;border:0;background:none;padding:7px 0;flex:none}.sn i{display:block;height:30px;border-radius:15px;background:#a89a8d;position:relative;transition:background .15s}.sn i::after{content:"";position:absolute;width:24px;height:24px;border-radius:50%;background:#fff;top:3px;left:3px;transition:left .15s}.sn[aria-checked=true] i{background:var(--osc)}.sn[aria-checked=true] i::after{left:31px}
+.tip{background:var(--crema);border-radius:8px;padding:14px 16px;margin-top:20px;font-size:15px}.tip b{font-weight:600}
+.pf{margin-top:auto;padding-top:22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.pf strong{display:block;font-size:clamp(24px,2.700vw,32px);line-height:1.1;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}.pf div:last-child{display:flex;gap:8px}
+.des{list-style:none;padding:0;margin:14px 0}.des li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--linea)}.des li span:last-child{white-space:nowrap;font-weight:600}
+.total{background:var(--org);border-radius:8px;padding:16px 18px;margin:0 0 16px}.total strong{display:block;font-size:clamp(30px,4vw,42px);line-height:1.1;font-weight:600}
+.txt{width:100%;min-height:48px;border:2px solid var(--linea);border-radius:8px;padding:10px 14px;background:#fff}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.car button{border:0;background:none;text-decoration:underline;min-height:44px;font-weight:400;padding:0 0 0 12px}
+@media(max-width:860px){.q{grid-template-columns:minmax(0,1fr)}.vis{top:64px;z-index:5;border-radius:10px 10px 0 0}.vis canvas{height:34vh;min-height:210px;flex:none}.ctl{padding:6px 10px;gap:6px}.ctl button{padding:4px 12px;font-size:14px}.pan{min-height:0}html{scroll-padding-top:70px}}
+@media(max-width:480px){.pf div:last-child{width:100%}.pf .btn{flex:1}#cotizador{padding-inline:0}#cotizador>h2,#cotizador>p{margin-inline:16px}.pasos button{font-size:13px}.dos{grid-template-columns:1fr}.op button{padding:10px;gap:8px}.op:not(.t3) button svg{width:34px}}
+</style>
+<section class="b" id="cotizador"><h2>Diseña tu mueble y conoce su precio</h2><p>Cinco pasos cortos. El modelo 3D y el valor cambian mientras eliges, y no necesitas registrarte.</p>
+<div class="q"><div class="vis"><canvas id="c-cot" role="img" aria-label="Vista 3D de tu mueble con sus medidas"></canvas><div class="ctl"><button id="v-abrir" aria-pressed="false">Abrir</button><button id="v-girar">Girar</button><button id="v-per" aria-pressed="false">Comparar con una persona</button></div></div>
+<div class="pan"><div class="pasos" id="pasos" role="group" aria-label="Pasos"></div><div id="paso"></div>
+<div class="pf"><div aria-live="polite"><span class="nota">Valor estimado</span><strong id="precio"></strong></div><div><button class="btn o" id="atras">Atrás</button><button class="btn" id="sig">Siguiente</button></div></div></div></div></section>
+
+<style>
+.int{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.200fr);gap:20px 48px;align-items:center}
+.int canvas{height:clamp(340px,50vw,600px)}.int input{width:100%;accent-color:var(--org);height:44px}
+.pz{margin-top:24px}.pz button{display:block;width:100%;text-align:left;border:0;background:none;border-top:1px solid var(--linea);padding:14px 0;min-height:52px;font-size:20px;font-weight:500}.pz p{color:var(--gris);padding-bottom:16px;max-width:54ch}
+.pz [aria-expanded=true]{color:var(--osc);font-weight:600}
+.dl{display:flex;justify-content:space-between;font-size:15px;font-weight:500}
+@media(max-width:760px){.int{grid-template-columns:minmax(0,1fr)}.int>div:last-child{order:-1}}
+</style>
+<section class="b" id="por-dentro"><div class="int"><div><h2>Así es un mueble modular por dentro</h2><p>Se arma por piezas, por eso se adapta a cualquier pared. Toca cada parte para encontrarla en el modelo.</p><div class="pz" id="pz"></div></div>
+<div><canvas id="c-int" role="img" aria-label="Closet 3D que se separa en sus piezas"></canvas><label for="exp" class="dl"><span>Armado</span><span>Por piezas</span></label><input type="range" id="exp" min="0" max="100" value="70" aria-label="Separar las piezas del mueble"></div></div></section>
+
+<style>
+#ideas{background:var(--crema);padding-right:0}
+.ih{display:flex;justify-content:space-between;align-items:end;gap:16px;padding-right:max(5vw,16px,calc(50vw - 620px))}.ih>div:last-child{flex:none;display:flex;gap:8px}
+.ca{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:32px;padding:4px 16px 12px 4px}
+.ca article{flex:none;scroll-snap-align:start;height:clamp(360px,42vw,500px);width:min(80vw,400px);position:relative;border-radius:6px;overflow:hidden;color:#fff;background:var(--cafe)}.ca .an{width:min(86vw,760px)}
+.ca img{width:100%;height:100%;object-fit:cover}.ca article>div{position:absolute;inset:auto 0 0;padding:90px 20px 20px;background:linear-gradient(#1d0c0400,#1d0c04e6 62%)}.ca p{margin:4px 0 14px;font-size:16px}.ca .btn{min-height:44px;padding:6px 18px;font-size:16px}
+</style>
+<section class="b" id="ideas"><div class="ih"><div><h2>Ideas para cada ambiente</h2><p>Imágenes de referencia. Elige una y ajústala a tu espacio en el cotizador.</p></div><div><button class="rd" id="ca-a" aria-label="Idea anterior">‹</button><button class="rd" id="ca-s" aria-label="Idea siguiente">›</button></div></div>
+<div class="ca" id="ca" tabindex="0" aria-label="Ideas por ambiente"></div></section>
+
+<style>
+.pr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:36px;list-style:none;padding:0;counter-reset:p}
+.pr li{counter-increment:p;padding:0 20px 0 0}.pr li::before{content:counter(p);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--org);font-weight:700;font-size:20px;box-shadow:0 0 0 8px #fff;position:relative}
+.pr li>i{display:block;height:3px;background:var(--org);margin:-23px -20px 38px 0}.pr li:last-child>i{background:none}.pr p{color:var(--gris);margin-top:6px;font-size:16px}
+.se{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:56px;padding-top:36px;border-top:1px solid var(--linea)}.se svg{width:42px;height:42px;fill:none;stroke:var(--osc);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;margin-bottom:10px}.se p{color:var(--gris);font-size:16px;margin-top:4px}
+@media(max-width:760px){.se{grid-template-columns:1fr 1fr}.pr{grid-template-columns:minmax(0,1fr)}.pr li{display:grid;grid-template-columns:44px 1fr;column-gap:20px;padding:0 0 28px}.pr li::before{grid-row:span 2}.pr li>i{display:none}}
+</style>
+<section class="b" id="proceso"><h2>De tu idea a tu casa</h2>
+<ol class="pr"><li><i></i><h3>Nos cuentas tu idea</h3><p>Envía tu cotización por WhatsApp o visítanos en Santo Domingo.</p></li><li><i></i><h3>La diseñamos en 3D</h3><p>Ves tu mueble a tu gusto antes de cortar una sola pieza.</p></li><li><i></i><h3>Lo fabricamos</h3><p>Cortamos y armamos cada módulo con tus medidas.</p></li><li><i></i><h3>Lo instalamos</h3><p>La instalación profesional está incluida.</p></li></ol>
+<div class="se"><div><svg viewBox="0 0 42 42"><path d="M21 4c8 10 12 15 12 21a12 12 0 0 1-24 0c0-6 4-11 12-21z"/><path d="m15 25 5 5 8-9"/></svg><h3>Melamina RH</h3><p>Más resistente a la humedad.</p></div><div><svg viewBox="0 0 42 42"><path d="M21 4 35 9v11c0 9-6 15-14 18C13 35 7 29 7 20V9z"/><path d="m14 20 5 5 9-10"/></svg><h3>Garantía</h3><p>En todos nuestros muebles.</p></div><div><svg viewBox="0 0 42 42"><path d="M3 10h22v20H3zM25 17h8l6 7v6H25z"/><circle cx="11" cy="31" r="4" fill="#fff"/><circle cx="31" cy="31" r="4" fill="#fff"/></svg><h3>Envíos</h3><p>A nivel nacional.</p></div><div><svg viewBox="0 0 42 42"><path d="M6 5h30v32H6zM21 5v32M6 21h30M17 12v3M25 12v3M17 27v3M25 27v3"/></svg><h3>Modelos listos</h3><p>También tenemos muebles ya fabricados.</p></div></div></section>
+
+<style>
+#dudas{background:var(--crema);display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.300fr);gap:24px 48px}
+details{border-top:1px solid #cdbba8;padding:4px 0}summary{cursor:pointer;font-weight:600;font-size:19px;padding:14px 0;min-height:44px}details p{padding:0 0 18px;max-width:62ch;color:var(--gris)}summary::marker{color:var(--org)}
+#contacto{background:var(--org)}#contacto h2+p{color:var(--ink);font-size:19px}
+.co{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:36px}.co a,.co div{border-top:2px solid var(--ink);padding:16px 0 22px;text-decoration:none;font-size:clamp(20px,2.600vw,30px);font-weight:600;line-height:1.2;overflow-wrap:anywhere}.co a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}.co span{display:block;font-size:16px;font-weight:400;margin-bottom:4px}
+footer{background:#fff;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;padding:28px max(5vw,16px,calc(50vw - 620px)) 96px}footer p{font-size:16px;color:var(--gris);max-width:36ch}
+.fl{position:fixed;right:16px;bottom:16px;z-index:19;background:var(--ink);color:#fff;border-radius:50%;width:60px;height:60px;display:grid;place-items:center;box-shadow:0 0 0 3px #fff}
+@media(max-width:760px){#dudas,.co{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="b" id="dudas"><h2>Preguntas frecuentes</h2><div>
+<details open><summary>¿El precio del cotizador es definitivo?</summary><p>Es una estimación para que planifiques. Modla confirma el valor final después de revisar tus medidas, el lugar de instalación y los acabados.</p></details>
+<details><summary>¿Qué es la melamina RH?</summary><p>Es un tablero con resinas que lo hacen más resistente a la humedad que el tablero común, cubierto con una lámina decorativa fácil de limpiar. Soporta ambientes húmedos y salpicaduras, pero no conviene dejar agua estancada sobre los bordes.</p></details>
+<details><summary>¿Cómo mido mi espacio?</summary><p>Mide el ancho a la altura del piso, del centro y del techo, y usa la medida menor. Haz lo mismo con el alto. Anota tomas de corriente, ventanas y puertas cercanas, y envía una foto por WhatsApp.</p></details>
+<details><summary>¿Veo el diseño antes de que fabriquen?</summary><p>Sí. Primero recibes el modelo 3D para revisarlo y aprobarlo. Consulta la forma de pago y el plazo de entrega junto con tu cotización.</p></details>
+<details><summary>¿Hacen envíos fuera de Santo Domingo?</summary><p>Sí, a nivel nacional. El costo depende del destino y del tamaño del mueble.</p></details></div></section>
+<section class="b" id="contacto"><h2>Hablemos de tu proyecto</h2><p>Escríbenos con una foto de tu espacio y sus medidas aproximadas.</p>
+<div class="co"><a href="https://wa.me/593987909106" target="_blank" rel="noopener"><span>WhatsApp</span>098 790 9106</a><a href="https://wa.me/593988674985" target="_blank" rel="noopener"><span>WhatsApp</span>098 867 4985</a><a href="https://www.instagram.com/modla_sd/" target="_blank" rel="noopener"><span>Instagram</span>@modla_sd</a><a href="mailto:modla.mobiliario@gmail.com"><span>Correo</span>modla.mobiliario@gmail.com</a><a href="https://maps.app.goo.gl/UApgyjoAorwKsjLu9" target="_blank" rel="noopener"><span>Ubicación</span>Santo Domingo, Ecuador</a><a href="#cotizador"><span>Cotizador</span>Diseña tu mueble en 3D</a></div></section>
+</main>
+<footer><img src="img/logo-modla.png" alt="Modla, Diseño Mobiliario" width="160" height="169"><p>Diseño de mobiliario. Muebles de melamina a medida en Santo Domingo, Ecuador.</p></footer>
+<a class="fl" href="https://wa.me/593987909106?text=Hola%20Modla%2C%20quiero%20informaci%C3%B3n%20sobre%20un%20mueble." target="_blank" rel="noopener" aria-label="Escribir a Modla por WhatsApp"><svg width="32" height="32"><use href="#wa"/></svg></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="tarifas.js"></script>
+<script>
+{
+const WA='593987909106', MAIL='modla.mobiliario@gmail.com';
+
+const $=i=>document.getElementById(i),cl=(v,a,b)=>Math.min(b,Math.max(a,v)),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const usd=n=>'$'+Math.round(n).toLocaleString('es-EC');
+const TONOS={roble:['Roble','#b88a58',1],nogal:['Nogal','#70452a',1],cedro:['Cedro','#93492a',1],arena:['Arena','#d9c6aa',0],blanco:['Blanco','#f3efe8',0],grafito:['Grafito','#3b3a3b',0]};
+const TIR={barra:['Barra metálica','#c9c9c7'],negro:['Barra negra','#1c1a19'],perfil:['Perfil oculto','']};
+// medidas en cm: [mín, máx, pequeño, mediano, grande]
+const T={
+ closet:{n:'Closet',p:'Colgador, repisas, cajonera y altillo.',w:[80,400,120,180,270],h:[180,280,220,240,250],d:[45,70,55,60,60],caj:4,pt:45,led:0,front:'roble',body:'roble',tip:'Con 60 cm de fondo la ropa colgada entra sin rozar la puerta.',ic:'<path d="M8 4h28v34H8zM22 4v34M8 12h28M19 22v5M25 22v5"/>'},
+ cocina:{n:'Cocina',p:'Muebles altos y bajos, recta o en L.',w:[120,500,180,240,330],h:[200,260,220,220,230],d:[50,65,60,60,60],caj:3,pt:45,led:0,front:'arena',body:'arena',tip:'Marca dónde están el agua, el gas y los enchufes antes de elegir los módulos.',ic:'<path d="M4 6h34v10H4zM4 24h34v14H4zM21 6v10M15 24v14M15 31H4M27 24v14"/>'},
+ tv:{n:'Centro de TV',p:'Panel de listones, mueble flotante y repisas.',w:[120,400,160,220,300],h:[150,270,180,210,240],d:[30,50,35,40,40],caj:2,pt:60,led:1,front:'nogal',body:'nogal',tip:'Deja unos 20 cm libres a cada lado del televisor para que respire el conjunto.',ic:'<path d="M9 8h24v15H9zM3 30h36v8H3zM21 30v8M21 23v3"/>'},
+ escritorio:{n:'Escritorio',p:'Superficie de trabajo con cajonera y repisas.',w:[90,300,110,150,200],h:[75,240,75,190,210],d:[45,75,50,55,60],caj:3,pt:0,led:1,front:'roble',body:'roble',tip:'Una altura de trabajo de 75 cm resulta cómoda para la mayoría de adultos.',ic:'<path d="M4 20h34M7 20v18M25 20h11v18H25zM25 29h11M10 7h22M10 12h22"/>'},
+ repisa:{n:'Repisa LED',p:'Estantes iluminados sobre fondo de listones.',w:[40,180,50,70,110],h:[120,270,180,210,230],d:[25,45,30,35,35],caj:0,pt:35,led:1,front:'grafito',body:'nogal',tip:'Aprovecha una esquina vacía: desde 40 cm de ancho ya funciona.',ic:'<path d="M11 4v34h20V4zM11 11h20M11 18h20M11 25h20M21 25v13"/>'},
+ zapatera:{n:'Zapatera',p:'Puertas y cajones para ordenar la entrada.',w:[60,220,80,120,160],h:[70,200,90,100,120],d:[25,45,30,35,38],caj:4,pt:40,led:0,front:'nogal',body:'nogal',tip:'Un par de zapatos de adulto ocupa cerca de 20 cm de ancho.',ic:'<path d="M4 10h34v25H4zM26 10v25M15 10v25M26 18h12M26 26h12M7 35v3M35 35v3"/>'}};
+const nuevo=(t,k=1)=>{const o=T[t];const c={type:t,w:o.w[2+k],h:o.h[2+k],d:o.d[2+k],L:0,lado:160,caj:o.caj,led:o.led,soft:0,front:o.front,body:o.body,tir:t=='repisa'?'perfil':'barra'};c.pt=autoP(c);return c};
+const maxP=c=>c.type=='escritorio'?0:cl(Math.floor((c.w-(c.type=='zapatera'?30:0))/28),1,14),autoP=c=>T[c.type].pt?cl(Math.round((c.w-(c.type=='zapatera'?40:0))/T[c.type].pt),1,maxP(c)):0;
+const maxC=c=>({closet:6,cocina:4,tv:4,escritorio:4,repisa:0,zapatera:6})[c.type];
+
+function precio(c){
+ const o=T[c.type],m=(c.w+(c.type=='cocina'&&c.L?Math.max(0,c.lado-60):0))/100;
+ const nP=c.type=='cocina'?c.pt*2:c.type=='closet'&&c.h>=200?c.pt*2:c.pt;
+ const r=[[`${o.n} en melamina RH, ${c.w} × ${c.h} × ${c.d} cm${c.type=='cocina'&&c.L?`, en L con lado de ${c.lado} cm`:''}`,TARIFAS.base[c.type]*m*(.5+.5*c.h/o.h[3])*(.7+.3*c.d/o.d[3])]];
+ if(c.caj)r.push([`${c.caj} ${c.caj>1?'cajones':'cajón'}`,c.caj*TARIFAS.cajon]);
+ if(c.led)r.push(['Iluminación LED',Math.max(1,m)*TARIFAS.ledPorMetro*(c.type=='repisa'?4:2)]);
+ if(c.soft&&nP)r.push([`Cierre suave en ${nP} puertas`,nP*TARIFAS.cierreSuavePorPuerta]);
+ const t=TARIFAS.tirador[c.tir]*(nP+c.caj);if(t)r.push([TIR[c.tir][0],t]);
+ const s=r.reduce((a,x)=>a+x[1],0),q=n=>Math.round(n/5)*5;
+ return{r,lo:q(s*TARIFAS.rango[0]),hi:q(s*TARIFAS.rango[1])}}
+const ran=p=>`${usd(p.lo)} a ${usd(p.hi)}`;
+
+/* ===== Motor 3D ===== */
+const G=window.THREE,V=[];let R=null;const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(G)try{R=new G.WebGLRenderer({antialias:true,alpha:true});R.outputEncoding=G.sRGBEncoding;R.shadowMap.enabled=true;R.shadowMap.type=G.PCFSoftShadowMap;R.setPixelRatio(1);R.setSize(16,16)}catch(e){R=null}
+const col=h=>new G.Color(h).convertSRGBToLinear(),tex={};
+function veta(k){if(tex[k])return tex[k];const c=document.createElement('canvas');c.width=c.height=512;const x=c.getContext('2d');x.fillStyle=TONOS[k][1];x.fillRect(0,0,512,512);let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+ if(TONOS[k][2])for(let i=0;i<420;i++){const X=r()*512,a=r()*6.3,m=r()*5;x.strokeStyle=r()<.6?`rgba(40,16,4,${.02+r()*.07})`:`rgba(255,225,180,${r()*.08})`;x.lineWidth=.5+r()*2.500;x.beginPath();for(let y=0;y<=512;y+=32)x.lineTo(X+Math.sin(y/512*6.2832+a)*m,y);x.stroke()}
+ const t=new G.CanvasTexture(c);t.wrapS=t.wrapT=G.RepeatWrapping;t.encoding=G.sRGBEncoding;t.anisotropy=4;return tex[k]=t}
+let brillo;function halo(){if(brillo)return brillo;const c=document.createElement('canvas');c.width=4;c.height=64;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,0,64);g.addColorStop(0,'rgba(255,190,95,.95)');g.addColorStop(.4,'rgba(255,160,60,.35)');g.addColorStop(1,'rgba(255,140,40,0)');x.fillStyle=g;x.fillRect(0,0,4,64);return brillo=new G.CanvasTexture(c)}
+
+function armar(c){
+ const g=new G.Group(),mv=[],W=c.w/100,H=c.h/100,D=c.d/100,t=.02,M=(o)=>new G.MeshStandardMaterial(Object.assign({roughness:.72,metalness:0},o));
+ const m={f:M({map:veta(c.front)}),b:M({map:veta(c.body)}),i:M({map:veta(c.body),color:col('#cfc6bd')}),tir:M({color:col(TIR[c.tir][1]||'#222'),metalness:.5,roughness:.35}),neg:M({color:col('#141312'),roughness:.3}),mes:M({color:col('#f4f2ee'),roughness:.3}),par:M({color:col('#eadfd2'),roughness:1}),met:M({color:col('#b9bcbd'),metalness:.6,roughness:.3}),led:new G.MeshBasicMaterial({color:col('#ffd391')}),hal:new G.MeshBasicMaterial({map:halo(),transparent:true,depthWrite:false,blending:G.AdditiveBlending})};
+ let sem=3;const rnd=()=>(sem=sem*16807%2147483647)/2147483647;
+ const geo=(w,h,d)=>{const q=new G.BoxGeometry(w,h,d),u=q.attributes.uv,S=[[d,h],[d,h],[w,d],[w,d],[w,h],[w,h]],a=rnd(),b=rnd();for(let i=0;i<24;i++){const s=S[i>>2|0];u.setXY(i,u.getX(i)*s[0]*.9+a,u.getY(i)*s[1]*.45+b)}return q};
+ const box=(p,w,h,d,x,y,z,mat,k,ex)=>{const e=new G.Mesh(geo(Math.max(w,.002),Math.max(h,.002),Math.max(d,.002)),mat);e.position.set(x,y,z);e.castShadow=mat!=m.led;e.receiveShadow=true;e.userData.k=k||'estructura';p.add(e);if(ex){mv.push({o:e,p:e.position.clone(),ex})}return e};
+ const cil=(p,r1,r2,h,x,y,z,mat)=>{const e=new G.Mesh(new G.CylinderGeometry(r1,r2,h,20),mat);e.position.set(x,y,z);e.castShadow=true;p.add(e);return e};
+ const luz=(p,w,x,y,z,zb,alt=.3)=>{if(!c.led)return;box(p,w,.008,.014,x,y,z,m.led,'luz',[x*.5,0,.35]);const e=new G.Mesh(new G.PlaneGeometry(w,alt),m.hal);e.position.set(x,y-alt/2,zb);e.userData.k='x';p.add(e);mv.push({o:e,p:e.position.clone(),ex:[x*.5,0,-.35]})};
+ const tir=(p,w,h,z,x,y,vert)=>{if(c.tir=='perfil')box(p,vert?.012:w*.96,vert?h*.96:.012,.006,vert?x+Math.sign(x)*.022:0,vert?0:h/2-.008,z+.002,m.neg,'puertas');else{const L=vert?Math.min(.22,h*.45):Math.min(.2,w*.5);box(p,vert?.012:L,vert?L:.012,.012,x,y,z+.03,m.tir,'puertas');for(const s of[-1,1])box(p,.01,.01,.03,x+(vert?0:s*L*.38),y+(vert?s*L*.38:0),z+.014,m.tir,'puertas')}};
+ const puertas=(p,x0,x1,y0,y1,z,n,hy=0,mat=m.f)=>{const w=(x1-x0)/n;for(let i=0;i<n;i++){const izq=n==1||i%2==0,q=new G.Group(),hx=izq?x0+i*w:x0+(i+1)*w,s=izq?1:-1,h=y1-y0;q.position.set(hx,(y0+y1)/2,z);p.add(q);box(q,w-.006,h-.006,.018,s*w/2,0,.01,mat,'puertas');const hd=new G.Group();hd.position.x=s*w/2;q.add(hd);tir(hd,w,h,.018,s*(w/2-.045),hy*h*.32,1);mv.push({o:q,p:q.position.clone(),ex:[hx*.5,0,1.05],giro:-s*1.8})}};
+ const cajones=(p,x0,x1,y0,y1,zb,z,n)=>{const h=(y1-y0)/n,w=x1-x0,L=z-zb-.04;for(let i=0;i<n;i++){const q=new G.Group();q.position.set((x0+x1)/2,y0+h*(i+.5),z);p.add(q);box(q,w-.006,h-.006,.018,0,0,.01,m.f,'cajones');for(const s of[-1,1])box(q,.014,h*.6,L,s*(w/2-.03),-.01,-L/2,m.i,'cajones');box(q,w-.06,.01,L,0,-h*.3,-L/2,m.i,'cajones');box(q,w-.06,h*.6,.012,0,-.01,-L,m.i,'cajones');tir(q,w,h,.018,0,0,0);q.traverse(o=>{if(o.isMesh)o.userData.k='cajones'});mv.push({o:q,p:q.position.clone(),ex:[(x0+x1)*.25,0,.62],sale:L*(.35+.35*(i+1)/n)})}};
+ const caja=(p,x0,x1,y0,y1,z0,z1,rep=0)=>{const x=(x0+x1)/2,y=(y0+y1)/2,z=(z0+z1)/2,w=x1-x0,h=y1-y0,d=z1-z0,s=x*.5;box(p,t,h,d,x0+t/2,y,z,m.b,'estructura',[s-.14,0,0]);box(p,t,h,d,x1-t/2,y,z,m.b,'estructura',[s+.14,0,0]);box(p,w-2*t,t,d,x,y1-t/2,z,m.b,'estructura',[s,.12,0]);box(p,w-2*t,t,d,x,y0+t/2,z,m.b,'estructura',[s,-.03,0]);box(p,w-2*t,h-2*t,.008,x,y,z0+.006,m.i,'fondo',[s,0,-.35]);for(let i=1;i<=rep;i++)box(p,w-2*t,t,d-.04,x,y0+h*i/(rep+1),z,m.i,'repisas',[s,0,.3])};
+ const lis=(p,w,h,x,y,z,mat)=>{box(p,w,h,.01,x,y,z,m.neg,'fondo');const n=Math.floor(w/.045),q=new G.InstancedMesh(new G.BoxGeometry(.028,h,.022),mat,n),a=new G.Matrix4();for(let i=0;i<n;i++)q.setMatrixAt(i,a.makeTranslation(x-w/2+(i+.5)*w/n,y,z+.014));q.castShadow=q.receiveShadow=true;q.userData.k='fondo';p.add(q)};
+ const deco=(p,x,y,z,w)=>{const P=['#e9e2d8','#c8a27c','#8c8378','#e6702e'];const k=Math.floor(rnd()*3);if(k==0){for(let i=0;i<4;i++){const h=.13+rnd()*.05;box(p,.024,h,.1,x-.05+i*.027,y+h/2,z,M({color:col(P[Math.floor(rnd()*4)])}),'x')}}else if(k==1){cil(p,.035,.05,.11,x,y+.055,z,M({color:col(P[0])}))}else{cil(p,.04,.03,.06,x,y+.03,z,M({color:col('#efe9e0')}));const e=new G.Mesh(new G.IcosahedronGeometry(.055,1),M({color:col('#5f7a45'),flatShading:true}));e.position.set(x,y+.1,z);e.castShadow=true;p.add(e)}};
+ const zb=-D/2,zf=D/2-.02;
+
+ if(c.type=='closet'){const z=.08,cols=Math.max(1,Math.ceil(c.pt/2)),cw=W/cols,alt=H>=2?H-.45:H;box(g,W-.02,z,D-.06,0,z/2,-.02,m.b,'estructura',[0,-.06,0]);let q=c.pt;
+  for(let i=0;i<cols;i++){const x0=-W/2+i*cw,x1=x0+cw,n=Math.min(2,q);q-=n;const ult=i==cols-1,hc=ult?Math.min(c.caj*.2,1.1):0;
+   caja(g,x0,x1,z,alt,zb,zf,0);if(alt<H){caja(g,x0,x1,alt,H,zb,zf);puertas(g,x0,x1,alt,H,zf,n,-.8)}
+   const y0=z+hc;if(hc){cajones(g,x0+.004,x1-.004,z,y0,zb,zf,c.caj);box(g,cw-2*t,t,D-.05,(x0+x1)/2,y0+.01,-.01,m.i,'repisas',[(x0+x1)*.25,0,.3])}
+   puertas(g,x0,x1,y0,alt,zf,n,0);
+   if(i%2==0){const y=alt-.12,r=cil(g,.012,.012,cw-.05,(x0+x1)/2,y,0,m.met);r.rotation.z=Math.PI/2;r.userData.k='x';mv.push({o:r,p:r.position.clone(),ex:[(x0+x1)*.25,0,.3]});const P=['#f2ece3','#c9b49b','#35302c','#7d8a92','#e6702e','#d8cfc4'];const L=Math.floor((cw-.2)/.055);for(let j=0;j<L;j++){const h=Math.min(.62,y-y0-.1)*(.8+rnd()*.2),e=box(g,.028,h,D*.62,x0+.1+j*.055,y-.03-h/2,0,M({color:col(P[Math.floor(rnd()*6)]),roughness:1}),'x',[(x0+x1)*.25,0,.3])}
+    box(g,cw-2*t,t,D-.05,(x0+x1)/2,Math.max(y0+.03,z+.3),-.01,m.i,'repisas',[(x0+x1)*.25,0,.3])}
+   else for(let j=1;j<5;j++){const y=y0+(alt-y0)*j/5;box(g,cw-2*t,t,D-.05,(x0+x1)/2,y,-.01,m.i,'repisas',[(x0+x1)*.25,0,.3]);for(let k=0;k<2;k++){const h=.08+rnd()*.08;box(g,cw*.32,h,D*.6,(x0+x1)/2+(k-.5)*cw*.42,y+.01+h/2,0,M({color:col(['#f2ece3','#c9b49b','#7d8a92'][Math.floor(rnd()*3)]),roughness:1}),'x',[(x0+x1)*.25,0,.3])}}
+   luz(g,cw-.06,(x0+x1)/2,alt-.03,zf-.05,zb+.02,.6)}}
+
+ else if(c.type=='cocina'){const run=(p,len,blin,princ)=>{const x0=-len/2,yb=.1,yt=.86,y2=1.42,da=.34;p.position&&0;
+   box(p,len,yb,D-.1,0,yb/2,-.03,m.neg);box(p,len+.0,.03,D+.02,0,yt+.015,0,m.mes,'x');
+   let a=x0+(blin?D:0),b=x0+(blin?da:0);if(blin){caja(p,x0,a,yb,yt,zb,zf);caja(p,x0,b,y2,H,zb,zb+da)}
+   let ww=x0+len-a;if(princ&&c.caj){const cw=Math.min(.5,ww/2);caja(p,a,a+cw,yb,yt,zb,zf);cajones(p,a,a+cw,yb,yt,zb,zf,c.caj);a+=cw;ww-=cw}
+   const n=princ?c.pt:Math.max(1,Math.round(len/.45));const mods=Math.ceil(n/2);let q=n;for(let i=0;i<mods;i++){const k=Math.min(2,q);q-=k;const u=a+ww*i/mods,v=a+ww*(i+1)/mods;caja(p,u,v,yb,yt,zb,zf,1);puertas(p,u,v,yb,yt,zf,k,.9)}
+   const wa=x0+len-b;q=n;for(let i=0;i<mods;i++){const k=Math.min(2,q);q-=k;const u=b+wa*i/mods,v=b+wa*(i+1)/mods;caja(p,u,v,y2,H,zb,zb+da,1);puertas(p,u,v,y2,H,zb+da,k,-.9)}
+   luz(p,wa-.05,(b+x0+len)/2,y2-.006,zb+da-.05,zb+.012,.5);
+   const xs=princ?x0+len*.32+(blin?.3:0):0;if(princ){box(p,.56,.012,.44,xs,yt+.036,0,m.neg,'x');for(const i of[-1,1])for(const j of[-1,1])cil(p,.05,.05,.02,xs+i*.15,yt+.05,j*.11,m.met)}
+   if(princ&&len>1.5&&!c.L||!princ){const X=princ?x0+len*.78:0;box(p,.5,.01,.38,X,yt+.034,.02,m.met,'x');box(p,.42,.012,.3,X,yt+.036,.02,m.neg,'x');cil(p,.011,.011,.26,X,yt+.16,-.2,m.met);const e=box(p,.02,.02,.16,X,yt+.28,-.13,m.met,'x')}};
+  run(g,W,c.L,true);box(g,W,H+.12,.02,0,(H+.12)/2,zb-.012,m.par,'x');
+  if(c.L){const l=Math.max(.6,c.lado/100-D),q=new G.Group();q.rotation.y=Math.PI/2;q.position.set(-W/2+D/2,0,D/2+l/2);g.add(q);const caj=c.caj;run(q,l,false,false);box(g,.02,H+.12,l+D,-W/2-.012,(H+.12)/2,l/2,m.par,'x')}}
+
+ else if(c.type=='tv'){lis(g,W*.7,H-.02,-W*.15,H/2,zb+.006,m.b);const bx=W*.2;box(g,W*.3,H,.02,W*.35,H/2,zb+.01,m.b,'fondo');
+  const y0=.2,y1=.6;const cw=c.caj?W*.4:0,dx=-W/2+(W-cw);caja(g,-W/2,dx,y0,y1,zb,zf,0);puertas(g,-W/2,dx,y0,y1,zf,c.pt,.6);if(cw){caja(g,dx,W/2,y0,y1,zb,zf);const f=Math.max(1,Math.ceil(c.caj/2)),cc=c.caj>1?2:1;for(let i=0;i<cc;i++)cajones(g,dx+cw*i/cc,dx+cw*(i+1)/cc,y0,y1,zb,zf,cc==1?1:(i?Math.floor(c.caj/2):f))}
+  const tw=Math.min(W*.6,1.45),th=tw*.57,ty=Math.max(1.150,.72+th/2);box(g,tw,th,.035,-W*.15,ty,zb+.07,m.neg,'x');box(g,tw*.5,.05,.07,-W*.15,y1+.03,.02,m.neg,'x');
+  const n=Math.max(2,Math.round((H-.9)/.33));for(let i=0;i<=n;i++){const y=.85+(H-.87)*i/n;box(g,W*.3,.024,D*.62,W*.35,y,zb+D*.31,m.f,'repisas');if(i)luz(g,W*.28,W*.35,y-.016,zb+D*.55,zb+.024,.28);if(i<n){deco(g,W*.29,y+.012,zb+D*.3);deco(g,W*.42,y+.012,zb+D*.3)}}
+  luz(g,W-.04,0,y0-.006,zb+.1,zb+.03,.19)}
+
+ else if(c.type=='escritorio'){const y=Math.min(.75,H),cw=c.caj?.42:0;box(g,W,.03,D,0,y-.015,0,m.f,'estructura');box(g,t,y-.03,D-.04,-W/2+.02,(y-.03)/2,0,m.b);
+  if(cw){caja(g,W/2-cw,W/2,.06,y-.03,zb,zf);cajones(g,W/2-cw,W/2,.06,y-.03,zb,zf,c.caj)}else box(g,t,y-.03,D-.04,W/2-.02,(y-.03)/2,0,m.b);
+  box(g,W-cw-.04,.3,.016,-cw/2,y-.2,zb+.03,m.b);
+  if(H>1.15){box(g,W,H-y,.02,0,(H+y)/2,zb+.01,m.b,'fondo');const n=Math.max(1,Math.round((H-1.15)/.36)),dd=Math.min(.26,D*.5);for(let i=0;i<=n;i++){const yy=1.2+(H-1.212)*i/n;box(g,W,.024,dd,0,yy,zb+dd/2,m.f,'repisas');luz(g,W-.04,0,yy-.016,zb+dd-.04,zb+.024,.3);if(i<n)for(let j=0;j<Math.floor(W/.35);j++)deco(g,-W/2+.2+j*.35,yy+.012,zb+dd/2)}for(const s of[-1,1])box(g,t,H-1.19,dd,s*(W/2-t/2),(H+1.19)/2,zb+dd/2,m.b)}
+  const X=-cw/2;box(g,.5,.3,.02,X,y+.26,-.06,m.neg,'x');box(g,.05,.14,.03,X,y+.07,-.08,m.neg,'x');box(g,.2,.01,.14,X,y+.006,-.07,m.neg,'x');box(g,.38,.012,.12,X,y+.008,.12,m.neg,'x')}
+
+ else if(c.type=='repisa'){const y=Math.min(.7,H*.34);caja(g,-W/2,W/2,.04,y,zb,zf,1);puertas(g,-W/2,W/2,.04,y,zf,c.pt,.8);lis(g,W,H-y,0,(H+y)/2,zb+.006,m.b);
+  const n=Math.max(2,Math.round((H-y)/.3));for(let i=1;i<=n;i++){const yy=y+(H-y)*i/n-.013;box(g,W,.026,D*.86,0,yy,zb+D*.45,m.f,'repisas');luz(g,W-.03,0,yy-.018,zb+D*.6,zb+.034,.27)}for(let i=0;i<n;i++){const yy=y+(H-y)*i/n+.002;for(let j=0;j<Math.max(1,Math.floor(W/.3));j++)deco(g,-W/2+.16+j*.3,yy,zb+D*.5)}}
+
+ else{const y0=.08,y1=H-.05,cw=c.caj?Math.min(.5,W*.38):0,a=-W/2,b=W/2-cw;for(const i of[-1,1])for(const j of[-1,1])cil(g,.018,.014,.08,i*(W/2-.06),.04,j*(D/2-.06),m.tir);
+  const q=Math.ceil(c.pt/2);let r=c.pt;for(let i=0;i<q;i++){const n=Math.min(2,r);r-=n;const u=a+(b-a)*i/q,v=a+(b-a)*(i+1)/q,k=Math.max(2,Math.round((y1-y0)/.22)-1);caja(g,u,v,y0,y1,zb,zf,k);puertas(g,u,v,y0,y1,zf,n,.3);for(let j=0;j<=k;j++)for(let s=0;s<Math.floor((v-u-.08)/.22);s++)for(const e of[0,1]){const o=box(g,.075,.05,Math.min(.24,D-.08),u+.09+s*.22+e*.085,y0+(y1-y0)*j/(k+1)+.045,0,M({color:col(['#f4f1ec','#2a2624','#e6702e','#8b6a4c'][(s+j*2)%4])}),'x')}luz(g,v-u-.05,(u+v)/2,y1-.03,zf-.04,zb+.014,.3)}
+  if(cw){caja(g,b,W/2,y0,y1,zb,zf);cajones(g,b,W/2,y0,y1,zb,zf,c.caj)}
+  box(g,W+.02,.022,D+.01,0,y1+.011,0,m.f);box(g,W,.05,.018,0,y1+.045,zb+.009,m.f);cil(g,.05,.07,.18,-W*.3,y1+.11,0,M({color:col('#efe9e0')}))}
+ return{g,mv}}
+
+function vista(id,o={}){const cv=$(id)||id;const v={cv,th:o.th??.55,ph:o.ph??.17,ab:0,abT:0,ex:0,exT:0,pad:o.pad||1.12,sucio:1,o};if(!R){cv.style.display='none';return v}
+ v.sc=new G.Scene();v.sc.add(new G.HemisphereLight(0xffffff,0xd9c0a6,.72));const s=v.sol=new G.DirectionalLight(0xfff1df,.82);s.castShadow=true;s.shadow.mapSize.set(1024,1024);s.shadow.bias=-.0006;s.shadow.normalBias=.012;s.shadow.radius=4;v.sc.add(s,s.target);
+ const p=new G.Mesh(new G.PlaneGeometry(40,40),new G.ShadowMaterial({opacity:.2}));p.rotation.x=-Math.PI/2;p.receiveShadow=true;v.sc.add(p);v.cam=new G.PerspectiveCamera(26,1,.1,60);v.x=cv.getContext('2d');
+ v.ro=new ResizeObserver(()=>{v.sucio=1;pedir()});v.ro.observe(cv);
+ let ini=null,mov=0;cv.addEventListener('pointerdown',e=>{ini=[e.clientX,e.clientY,v.th,v.ph];mov=0});
+ cv.addEventListener('pointermove',e=>{if(!ini)return;const dx=e.clientX-ini[0],dy=e.clientY-ini[1];if(Math.abs(dx)>5&&!mov){mov=1;cv.setPointerCapture(e.pointerId)}if(mov){v.thT=null;v.th=cl(ini[2]-dx*.009,-1.3,1.3);if(e.pointerType=='mouse')v.ph=cl(ini[3]+dy*.005,.02,.8);v.sucio=1;pedir()}});
+ const fin=e=>{if(ini&&!mov&&e.type=='pointerup'&&!o.fijo){v.abT=v.abT?0:1;o.alAbrir&&o.alAbrir(v.abT);pedir()}ini=null};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+ V.push(v);return v}
+function poner(v,c){if(!R)return;if(v.m){v.sc.remove(v.m.g);v.m.g.traverse(o=>{if(o.isMesh){o.geometry.dispose();o.material.dispose&&o.material.dispose()}})}
+ v.c=c;v.m=armar(c);v.bx=new G.Box3().setFromObject(v.m.g);v.bx.min.y=0;
+ if(v.per){const q=new G.Group(),mt=new G.MeshStandardMaterial({color:col('#ee6015'),roughness:.8}),ad=(ge,x,y,z=0,r=0)=>{const e=new G.Mesh(ge,mt);e.position.set(x,y,z);e.rotation.z=r;e.castShadow=true;q.add(e)};ad(new G.SphereGeometry(.105,20,16),0,1.595);ad(new G.CylinderGeometry(.17,.13,.56,18),0,1.170);ad(new G.SphereGeometry(.17,18,12,0,6.3,0,1.57),0,1.45*.999);for(const s of[-1,1]){ad(new G.CylinderGeometry(.078,.05,.9,14),s*.08,.45);ad(new G.CylinderGeometry(.045,.035,.62,12),s*.225,1.130,0,s*.1)}q.children[2].scale.y=.35;q.position.set(c.w/200+.45,0,.1);v.m.g.add(q);v.bx=new G.Box3().setFromObject(v.m.g);v.bx.min.y=0}
+ v.sc.add(v.m.g);const s=v.bx.getSize(new G.Vector3()),k=v.bx.getCenter(new G.Vector3()),r=s.length()*.75+.4;v.sol.target.position.copy(k);v.sol.position.set(k.x+r*.75,k.y+r*1.1,k.z+r*1.500);const q=v.sol.shadow.camera;q.left=q.bottom=-r;q.right=q.top=r;q.near=.05;q.far=r*5;q.updateProjectionMatrix();v.sucio=1;marca(v);pedir()}
+function marca(v){if(!v.m||!v.o.marca)return;const h=v.hm||(v.hm=new G.MeshStandardMaterial({color:col('#ee6015'),roughness:.6}));v.m.g.traverse(o=>{if(o.isMesh&&o.userData.k!='x'){o.userData.mt=o.userData.mt||o.material;o.material=o.userData.k==v.sel?h:o.userData.mt}});v.sucio=1;pedir()}
+function pintar(v){const w=v.cv.clientWidth,h=v.cv.clientHeight;if(!w||!h||!v.m)return;const e=Math.min(2,devicePixelRatio||1),W=Math.round(w*e),H=Math.round(h*e);if(v.cv.width!=W||v.cv.height!=H){v.cv.width=W;v.cv.height=H}
+ const a=v.ab,ea=a*a*(3-2*a);for(const p of v.m.mv){p.o.position.set(p.p.x+p.ex[0]*v.ex,p.p.y+p.ex[1]*v.ex,p.p.z+p.ex[2]*v.ex+(p.sale||0)*ea);if(p.giro)p.o.rotation.y=p.giro*ea}
+ const s=v.bx.getSize(new G.Vector3()),k=v.bx.getCenter(new G.Vector3()),tg=Math.tan(13*Math.PI/180),as=w/h,mx=.5*Math.hypot(s.x,s.z)*(1+.35*v.ex),my=.5*s.y*(1+.12*v.ex)+.12*mx;const di=Math.max(my/tg,mx/(tg*as))*v.pad+.5*s.z+v.ex*.5;k.z+=v.ex*.25;
+ v.cam.aspect=as;v.cam.position.set(k.x+di*Math.sin(v.th)*Math.cos(v.ph),k.y+di*Math.sin(v.ph),k.z+di*Math.cos(v.th)*Math.cos(v.ph));v.cam.lookAt(k);v.cam.updateProjectionMatrix();v.cam.updateMatrixWorld();
+ const c=R.domElement;if(c.width<W||c.height<H)R.setSize(Math.max(W,c.width),Math.max(H,c.height),false);R.setViewport(0,0,W,H);R.render(v.sc,v.cam);v.x.clearRect(0,0,W,H);v.x.drawImage(c,0,c.height-H,W,H,0,0,W,H);if(v.o.cotas)cotas(v,w,h,e)}
+function cotas(v,w,h,e){const c=v.c,x=v.x,W=c.w/200,H=c.h/100,D=c.d/200,pr=(a,b,d)=>{const p=new G.Vector3(a,b,d).project(v.cam);return[(p.x+1)/2*w,(1-p.y)/2*h]};x.save();x.scale(e,e);x.font='600 15px Outfit,sans-serif';x.textAlign='center';x.textBaseline='middle';const lado=v.th>=0?1:-1;
+ const zF=c.type=='cocina'&&c.L?c.lado/100-D:D,L=(a,b,t)=>{x.strokeStyle='#2a160d';x.lineWidth=1.500;x.beginPath();x.moveTo(...a);x.lineTo(...b);x.stroke();x.fillStyle='#2a160d';for(const p of[a,b]){x.beginPath();x.arc(...p,3,0,7);x.fill()}const n=x.measureText(t).width+16,X=cl((a[0]+b[0])/2,n/2+4,w-n/2-4),Y=cl((a[1]+b[1])/2,16,h-16);x.beginPath();x.rect(X-n/2,Y-13,n,26);x.fill();x.fillStyle='#fff';x.fillText(t,X,Y+1)};
+ L(pr(-W,0,zF+.18),pr(W,0,zF+.18),c.w+' cm');L(pr(-W*lado-.16*lado,0,D),pr(-W*lado-.16*lado,H,D),c.h+' cm');if(Math.abs(v.th)>.2)L(pr(W*lado+.12*lado,0,D),pr(W*lado+.12*lado,0,-D),c.d+' cm');x.restore()}
+let rq=0,ult=0;function pedir(){if(!rq&&R){rq=requestAnimationFrame(cuadro);ult=performance.now()}}
+function cuadro(n){rq=0;const dt=Math.min(.05,Math.max(.008,(n-ult)/1000));let sigue=0;for(const v of V){let a=0;for(const[k,q]of[['ab','abT'],['ex','exT'],['th','thT']]){if(v[q]==null||v[k]==v[q])continue;const f=v[q]-v[k];a=1;v[k]=quieto||Math.abs(f)<.004?v[q]:v[k]+f*Math.min(1,dt*(k=='th'?3:4.500));}if(a||v.sucio){v.sucio=0;pintar(v);if(a)sigue=1}}ult=n;if(sigue)rq=requestAnimationFrame(cuadro)}
+
+/* ===== Página ===== */
+const sw=(sel,p)=>Object.entries(TONOS).map(([k,t])=>`<button data-${p}="${k}" aria-pressed="${k==sel}" aria-label="${t[0]}" title="${t[0]}"><i style="background:${t[1]}"></i></button>`).join('');
+const press=(box,b)=>box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x==b));
+// Portada
+const hc={...nuevo('closet'),w:200,pt:4,led:1,front:'roble',body:'nogal'},vh=vista('c-hero',{th:-.75,pad:1.150});poner(vh,hc);vh.thT=.5;setTimeout(()=>{vh.abT=.62;pedir()},quieto?0:900);pedir();
+$('sw-hero').innerHTML=sw('roble','c');$('sw-hero').onclick=e=>{const b=e.target.closest('button');if(b){hc.front=b.dataset.c;press($('sw-hero'),b);poner(vh,hc)}};
+if(!R)$('c-hero').insertAdjacentHTML('afterend','<img src="img/ambiente.jpg" alt="Closet y escritorio a medida" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">');
+// Catálogo
+$('grid').innerHTML=Object.entries(T).map(([k,o])=>`<article data-t="${k}"><canvas id="g-${k}" role="img" aria-label="${o.n} en 3D"></canvas><h3>${o.n}</h3><p>${o.p}</p><span class="sw">${sw(o.front,'c')}</span><div class="pie"><b><small>desde</small> ${usd(precio(nuevo(k,0)).lo)}</b><button class="btn o" data-ir>Personalizar</button></div></article>`).join('')+'';
+$('grid').insertAdjacentHTML('afterend','<p class="nota" style="margin-top:24px">Precios referenciales en dólares para el tamaño pequeño de cada mueble.</p>');
+const gv={};for(const k in T){const c=nuevo(k);gv[k]={c,v:vista('g-'+k,{th:.5})};poner(gv[k].v,c)}
+$('grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.closest('article').dataset.t,g=gv[k];if(b.dataset.c){if(g.c.body==g.c.front&&k!='repisa')g.c.body=b.dataset.c;g.c.front=b.dataset.c;press(b.parentNode,b);poner(g.v,g.c)}else ir({...g.c})};
+// Comparador
+$('cmp-r').oninput=e=>$('cmp').style.setProperty('--x',e.target.value+'%');
+// Cotizador
+let S={c:nuevo('closet'),paso:0,car:[],nom:'',ciu:'',nota:'',tocoP:0};
+const vq=vista('c-cot',{th:.5,cotas:1,pad:1.250,alAbrir:a=>{$('v-abrir').setAttribute('aria-pressed',!!a);$('v-abrir').textContent=a?'Cerrar':'Abrir'}});
+const PASOS=['Mueble','Medidas','Color','Detalles','Precio'];
+function limpiar(c){const o=T[c&&c.type];if(!o)return nuevo('closet');const n={...nuevo(c.type),...c};for(const k of['w','h','d'])n[k]=cl(Math.round(+n[k]||o[k][3]),o[k][0],o[k][1]);n.lado=cl(Math.round(+n.lado||160),120,400);n.pt=o.pt?cl(+n.pt||1,1,maxP(n)):0;n.caj=cl(+n.caj||0,0,maxC(n));if(!TONOS[n.front])n.front=o.front;if(!TONOS[n.body])n.body=o.body;if(!TIR[n.tir])n.tir='barra';for(const k of['L','led','soft'])n[k]=n[k]?1:0;return n}
+function guardar(){try{localStorage.setItem('modla-cotizador',JSON.stringify(S))}catch(e){}}
+let ptmp=0;function modelo(){if(!ptmp)ptmp=requestAnimationFrame(()=>{ptmp=0;poner(vq,S.c)});$('precio').textContent=ran(precio(S.c));guardar()}
+const med=(k,n,a,b)=>`<div class="cam"><label for="r-${k}">${n}</label><div class="fila"><button class="rd" data-m="${k}" data-s="-5" aria-label="Reducir ${n}">−</button><input type="range" id="r-${k}" data-k="${k}" min="${a}" max="${b}" step="1" value="${S.c[k]}"><button class="rd" data-m="${k}" data-s="5" aria-label="Aumentar ${n}">+</button><input class="num" id="n-${k}" data-k="${k}" inputmode="numeric" value="${S.c[k]}" aria-label="${n} en centímetros"><span>cm</span></div></div>`;
+const cont=(k,n,s,a,b)=>`<div class="st"><span>${n}<small>${s}</small></span><button class="rd" data-n="${k}" data-s="-1" aria-label="Quitar ${n}" ${S.c[k]<=a?'disabled':''}>−</button><output>${S.c[k]}</output><button class="rd" data-n="${k}" data-s="1" aria-label="Agregar ${n}" ${S.c[k]>=b?'disabled':''}>+</button></div>`;
+const inte=(k,n,s)=>`<div class="st"><span>${n}<small>${s}</small></span><button class="sn" role="switch" id="s-${k}" aria-label="${n}" aria-checked="${!!S.c[k]}" data-i="${k}"><i></i></button></div>`;
+const items=()=>[...S.car,S.c],total=()=>items().map(precio).reduce((a,p)=>({lo:a.lo+p.lo,hi:a.hi+p.hi}),{lo:0,hi:0});
+const linea=c=>`${T[c.type].n}: ${c.w} × ${c.h} × ${c.d} cm${c.type=='cocina'&&c.L?` (en L, lado ${c.lado} cm)`:''}; frentes ${TONOS[c.front][0]}, estructura ${TONOS[c.body][0]}; ${c.pt?c.pt+' puertas'+(c.type=='cocina'?' en la parte baja':c.type=='closet'?' a lo ancho':'')+', ':''}${c.caj} cajones; ${TIR[c.tir][0].toLowerCase()}${c.led?'; luz LED':''}${c.soft?'; cierre suave':''}. Estimado: ${ran(precio(c))}`;
+const mensaje=()=>`Hola Modla, ${S.nom?'soy '+S.nom+' y ':''}quiero cotizar:\n\n${items().map((c,i)=>(i+1)+'. '+linea(c)).join('\n\n')}\n\nTotal estimado: ${ran(total())}${S.ciu?'\nCiudad: '+S.ciu:''}${S.nota?'\nDetalle: '+S.nota:''}`;
+function enlaces(){const m=mensaje();$('wa-env').href=`https://wa.me/${WA}?text=${encodeURIComponent(m)}`;$('ml-env').href=`mailto:${MAIL}?subject=${encodeURIComponent('Cotización de muebles')}&body=${encodeURIComponent(m)}`}
+function ver(){const c=S.c,o=T[c.type],p=S.paso;
+ $('pasos').innerHTML=PASOS.map((n,i)=>`<button data-p="${i}" class="${i<=p?'ya':''}" ${i==p?'aria-current="step"':''}>${n}</button>`).join('');
+ $('paso').innerHTML=[
+ ()=>`<h3 tabindex="-1">¿Qué quieres fabricar?</h3><p>Elige el más parecido. Luego lo ajustas.</p><div class="op">${Object.entries(T).map(([k,q])=>`<button data-t="${k}" aria-pressed="${k==c.type}"><svg viewBox="0 0 42 42">${q.ic}</svg><span>${q.n}</span></button>`).join('')}</div><div class="tip">¿Buscas otra cosa? Elige el mueble más cercano y descríbelo en el último paso.</div>`,
+ ()=>`<h3 tabindex="-1">¿Cuánto espacio tienes?</h3><p>Empieza con un tamaño y afínalo. Un aproximado es suficiente.</p><div class="op t3">${['Pequeño','Mediano','Grande'].map((n,i)=>`<button data-z="${i}" aria-pressed="${['w','h','d'].every(k=>c[k]==o[k][2+i])}">${n}<small>${o.w[2+i]} × ${o.h[2+i]} cm</small></button>`).join('')}</div>${c.type=='cocina'?`<div class="cam"><b>Forma</b><div class="op" style="margin-top:8px"><button data-l="0" aria-pressed="${!c.L}">Recta</button><button data-l="1" aria-pressed="${!!c.L}">En L</button></div></div>`:''}${med('w','Ancho',o.w[0],o.w[1])}${c.type=='cocina'&&c.L?med('lado','Segundo lado',120,400):''}${med('h','Alto',o.h[0],o.h[1])}${med('d','Fondo',o.d[0],o.d[1])}<div class="tip"><b>Consejo:</b> ${o.tip}</div>`,
+ ()=>`<h3 tabindex="-1">Elige los colores</h3><p>Combina dos tonos o usa el mismo en todo el mueble.</p>${[['front','Frentes y superficies'],['body',c.type=='tv'||c.type=='repisa'?'Panel y estructura':'Estructura']].map(([k,n])=>`<div class="cam"><b>${n}</b><div class="op t3" style="margin-top:8px">${Object.entries(TONOS).map(([q,t])=>`<button data-k="${k}" data-v="${q}" aria-pressed="${c[k]==q}"><i style="width:100%;height:38px;border-radius:4px;background:${t[1]};box-shadow:inset 0 0 0 1px #0002;margin-bottom:6px"></i>${t[0]}</button>`).join('')}</div></div>`).join('')}<div class="tip">Los tonos en pantalla son aproximados. Confirma el color con una muestra antes de fabricar.</div>`,
+ ()=>`<h3 tabindex="-1">Ajusta los detalles</h3><p>Todo se ve al instante en el modelo. Usa «Abrir» para mirar dentro.</p>${o.pt?cont('pt','Puertas',c.type=='cocina'?'En los muebles bajos':'A lo ancho del mueble',1,maxP(c)):''}${maxC(c)?cont('caj','Cajones','Se deslizan sobre rieles',0,maxC(c)):''}${inte('led','Luz LED','Tiras cálidas bajo repisas o en el interior')}${o.pt?inte('soft','Cierre suave','Bisagras que frenan la puerta sin golpes'):''}<div class="cam"><b>Tiradores</b><div class="op t3" style="margin-top:8px">${Object.entries(TIR).map(([k,t])=>`<button data-k="tir" data-v="${k}" aria-pressed="${c.tir==k}">${t[0]}</button>`).join('')}</div></div>`,
+ ()=>{const t=total();return`<h3 tabindex="-1">Tu cotización</h3><ul class="des">${precio(c).r.map(x=>`<li><span>${x[0]}</span><span>${usd(x[1])}</span></li>`).join('')}<li><span>Instalación profesional</span><span>Incluida</span></li></ul>${S.car.length?`<b>También en tu lista</b><ul class="des car">${S.car.map((q,i)=>`<li><span>${T[q.type].n}, ${q.w} × ${q.h} cm</span><span>${ran(precio(q))}<button data-q="${i}" aria-label="Quitar ${T[q.type].n}">Quitar</button></span></li>`).join('')}</ul>`:''}<div class="total">${S.car.length?`Total estimado de ${S.car.length+1} muebles`:'Total estimado'}<strong>${ran(t)}</strong></div><p class="nota">Valor referencial. Modla lo confirma al revisar tus medidas. ${c.type=='cocina'?'El mesón, el fregadero, la grifería y los electrodomésticos se cotizan aparte. ':''}El envío fuera de Santo Domingo depende del destino.</p>
+ <div class="dos cam"><label for="f-nom">Tu nombre<input class="txt" id="f-nom" data-f="nom" autocomplete="name" value="${esc(S.nom)}"></label><label for="f-ciu">Ciudad<input class="txt" id="f-ciu" data-f="ciu" value="${esc(S.ciu)}"></label></div><div class="cam"><label for="f-nota">¿Algo más que debamos saber?</label><textarea class="txt" id="f-nota" data-f="nota" rows="2">${esc(S.nota)}</textarea></div>
+ <div class="ctas" style="margin-top:18px"><a class="btn" id="wa-env" target="_blank" rel="noopener"><svg width="24" height="24"><use href="#wa"/></svg>Enviar por WhatsApp</a><button class="btn o" id="otro">Agregar otro mueble</button></div><div class="car" style="display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px"><button id="copiar" style="padding:0">Copiar cotización</button><a id="ml-env" style="padding:9px 0">Enviar por correo</a></div>`}
+ ][p]();
+ if(p==4)enlaces();$('atras').style.display=p?'':'none';$('sig').style.display=p==4?'none':'';$('precio').parentNode.style.display=p==4?'none':'';$('sig').textContent=p==3?'Ver precio':'Siguiente'}
+function paso(n){S.paso=cl(n,0,4);ver();guardar();const h=$('paso').querySelector('h3');h.focus({preventScroll:true});const b=$('pasos').getBoundingClientRect(),tope=innerWidth<=860?$('c-cot').parentNode.offsetHeight+80:90;if(b.top<tope)scrollBy({top:b.top-tope})}
+function ir(c){S.c=limpiar(c);S.tocoP=0;S.paso=1;ver();modelo();$('cotizador').scrollIntoView()}
+const camb=(k,v)=>{const o=k=='lado'?[120,400]:T[S.c.type][k];S.c[k]=cl(Math.round(v),o[0],o[1]);if(k=='w')S.c.pt=T[S.c.type].pt?(S.tocoP?cl(S.c.pt,1,maxP(S.c)):autoP(S.c)):0;$('r-'+k).value=S.c[k];if(document.activeElement!=$('n-'+k))$('n-'+k).value=S.c[k];document.querySelectorAll('[data-z]').forEach((b,i)=>b.setAttribute('aria-pressed',['w','h','d'].every(q=>S.c[q]==T[S.c.type][q][2+i])));modelo()};
+$('pasos').onclick=e=>{const b=e.target.closest('button');if(b)paso(+b.dataset.p)};$('sig').onclick=()=>paso(S.paso+1);$('atras').onclick=()=>paso(S.paso-1);
+$('paso').addEventListener('input',e=>{const d=e.target.dataset;if(d.f){S[d.f]=e.target.value;enlaces();guardar()}else if(e.target.type=='range')camb(d.k,+e.target.value);else if(d.k&&+e.target.value>=T[S.c.type][d.k=='lado'?'w':d.k][0])camb(d.k,+e.target.value)});
+$('paso').addEventListener('change',e=>{if(e.target.className=='num'){const v=parseFloat(e.target.value),k=e.target.dataset.k;camb(k,isNaN(v)?S.c[k]:v);e.target.value=S.c[k]}});
+$('paso').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,c=S.c;let foco=null;
+ if(d.t){S.c=nuevo(d.t);S.tocoP=0;foco=`[data-t=${d.t}]`}
+ else if(d.z){const o=T[c.type];for(const k of['w','h','d'])c[k]=o[k][2+ +d.z];S.tocoP=0;c.pt=autoP(c);foco=`[data-z="${d.z}"]`}
+ else if(d.l){c.L=+d.l;foco=`[data-l="${d.l}"]`}
+ else if(d.m)return camb(d.m,c[d.m]+ +d.s);
+ else if(d.n){c[d.n]+= +d.s;if(d.n=='pt')S.tocoP=1;foco=`[data-n=${d.n}][data-s="${d.s}"]`}
+ else if(d.i){c[d.i]=c[d.i]?0:1;b.setAttribute('aria-checked',!!c[d.i]);return modelo()}
+ else if(d.v){c[d.k]=d.v;press(b.parentNode,b);return modelo()}
+ else if(d.q){S.car.splice(+d.q,1)}
+ else if(b.id=='otro'){S.car.push({...c});S.c=nuevo(c.type);S.tocoP=0;modelo();return paso(0)}
+ else if(b.id=='copiar'){try{await navigator.clipboard.writeText(mensaje());b.textContent='Cotización copiada'}catch(x){b.textContent='No se pudo copiar'}return}
+ ver();modelo();if(foco){const f=$('paso').querySelector(foco);f&&f.focus({preventScroll:true})}});
+$('v-abrir').onclick=()=>{vq.abT=vq.abT?0:1;vq.o.alAbrir(vq.abT);pedir()};$('v-girar').onclick=()=>{vq.thT=vq.th>.1?-.65:vq.th<-.1?0:.6;pedir()};$('v-per').onclick=e=>{vq.per=!vq.per;e.target.setAttribute('aria-pressed',vq.per);poner(vq,S.c)};
+// Por dentro
+const PZ=[['estructura','Estructura','Laterales, base y techo de cada módulo. Varios módulos juntos forman un mueble del ancho que necesites.'],['puertas','Puertas','Es lo que más se ve, así que aquí conviene elegir el tono principal. Pueden llevar cierre suave.'],['cajones','Cajones','Se deslizan sobre rieles. Ubícalos entre la cadera y el piso para ver su contenido desde arriba.'],['repisas','Repisas','Dividen el interior según lo que guardes: más juntas para ropa doblada, más separadas para cajas.'],['fondo','Fondo','Cierra el módulo por detrás y ayuda a mantenerlo a escuadra.'],['luz','Luz LED','Una tira cálida en la parte alta ilumina el interior sin ocupar espacio.']];
+const vi=vista('c-int',{th:.72,ph:.2,fijo:1,marca:1,pad:1.050});vi.sel='puertas';vi.ex=vi.exT=.7;poner(vi,{...nuevo('closet'),w:170,pt:4,led:1,caj:3,front:'roble',body:'arena'});
+const pzs=()=>{$('pz').innerHTML=PZ.map(p=>`<button data-k="${p[0]}" aria-expanded="${p[0]==vi.sel}">${p[1]}</button>${p[0]==vi.sel?`<p>${p[2]}</p>`:''}`).join('')};pzs();
+$('pz').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;vi.sel=vi.sel==k?'':k;pzs();$('pz').querySelector(`[data-k=${k}]`).focus({preventScroll:true});if(R)marca(vi)};$('exp').oninput=e=>{vi.exT=e.target.value/100;pedir()};
+// Ideas
+const ID=[['ambiente','Dormitorio con estudio','Closet claro, repisas y escritorio en una sola pared.','closet',{w:240,led:1,front:'arena',body:'roble',tir:'negro',pt:6},'an'],['ins-cocina','Cocina abierta','Frentes en nogal con luz bajo los muebles altos.','cocina',{w:330,L:0,led:1,front:'nogal',body:'nogal',tir:'perfil',pt:7},'an'],['ins-tv','Sala','Panel de listones con mueble flotante.','tv',{w:260,led:1}],['ins-estudio','Estudio en casa','Repisas iluminadas y cajonera al alcance.','escritorio',{w:200,h:210,led:1,front:'nogal',body:'nogal'}],['ins-dormitorio','Vestidor','Colgador y repisas a la vista.','closet',{w:270,led:1,front:'arena',body:'nogal'}]];
+$('ca').innerHTML=ID.map((d,i)=>`<article class="${d[5]||''}"><img src="img/${d[0]}.jpg" alt="${d[1]}, imagen de referencia"><div><h3>${d[1]}</h3><p>${d[2]}</p><button class="btn" data-d="${i}">Cotizar algo así</button></div></article>`).join('');
+$('ca').onclick=e=>{const b=e.target.closest('button');if(b){const d=ID[b.dataset.d];ir({...nuevo(d[3]),...d[4]})}};
+const mv=s=>$('ca').scrollBy({left:s*$('ca').clientWidth*.7,behavior:quieto?'auto':'smooth'});$('ca-a').onclick=()=>mv(-1);$('ca-s').onclick=()=>mv(1);$('ca').onkeydown=e=>{if(e.target==$('ca')&&/^Arrow(Left|Right)$/.test(e.key)){e.preventDefault();mv(e.key=='ArrowLeft'?-1:1)}};
+// Estado
+function abrir(d){if(!d||!d.c)try{d=JSON.parse(localStorage.getItem('modla-cotizador')||'null')}catch(e){d=null}
+ if(d&&d.c){S={c:limpiar(d.c),paso:cl(d.paso|0,0,4),car:(Array.isArray(d.car)?d.car:[]).map(limpiar),nom:String(d.nom||''),ciu:String(d.ciu||''),nota:String(d.nota||''),tocoP:d.tocoP?1:0}}ver();modelo()}
+const hot=window.claude&&window.claude.hot;if(hot&&hot.snapshot)hot.snapshot(()=>S);if(hot&&hot.ready)hot.ready(abrir);else abrir(hot&&hot.data);
+if(document.fonts)document.fonts.ready.then(()=>{vq.sucio=1;pedir()});
+}
+</script>
+</body>
+</html>
