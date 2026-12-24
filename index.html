@@ -44,7 +44,7 @@ header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid 
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:27px;letter-spacing:-.02em;line-height:1}.logo{flex:none}
 nav{display:flex;gap:clamp(12px,2vw,28px);margin-left:auto;font-weight:500;font-size:16px}nav a{text-decoration:none;padding:10px 0;white-space:nowrap}nav a:hover{text-decoration:underline;text-decoration-color:var(--org);text-decoration-thickness:3px;text-underline-offset:6px}
 header .btn{min-height:44px;padding:8px 18px;font-size:16px;white-space:nowrap}
-@media(max-width:900px){nav{display:none}header .btn{margin-left:auto}}
+@media(max-width:1040px){nav{display:none}header .btn{margin-left:auto}}
 .hero{background:var(--crema);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:0 24px;padding-block:0;position:relative;overflow:hidden}
 .hero h1{font-size:clamp(38px,5.200vw,66px);line-height:1.02;letter-spacing:-.03em;font-weight:600;text-wrap:balance}
 .hero p{margin:20px 0 28px;font-size:19px;max-width:40ch}
@@ -57,17 +57,35 @@ header .btn{min-height:44px;padding:8px 18px;font-size:16px;white-space:nowrap}
 </style>
 <header>
 <a class="logo" href="#inicio" aria-label="Modla, inicio"><svg width="62" height="40" aria-hidden="true"><use href="#m"/></svg><svg width="122" height="29" aria-hidden="true"><use href="#n"/></svg></a>
-<nav aria-label="Principal"><a href="#muebles">Muebles</a><a href="#trabajos">Trabajos</a><a href="#cotizador">Cotizador</a><a href="#por-dentro">Por dentro</a><a href="#ideas">Ideas</a><a href="#contacto">Contacto</a></nav>
+<nav aria-label="Principal"><a href="#muebles">Muebles</a><a href="#trabajos">Trabajos</a><a href="#cotizador">Cotizador</a><a href="#por-dentro">Por dentro</a><a href="#ideas">Ideas</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a></nav>
 <a class="btn" href="#cotizador">Cotizar</a>
 </header>
 <main>
 <section class="b hero" id="inicio">
 <div><h1>Muebles modulares hechos a la medida de tu espacio</h1>
 <p>Elige un mueble, ajusta sus medidas y míralo en 3D. En Modla lo fabricamos en melamina RH y lo instalamos por ti.</p>
-<div class="ctas"><a class="btn" href="#cotizador">Diseñar y cotizar</a><a class="btn o" href="#trabajos">Ver trabajos</a></div></div>
+<div class="ctas"><a class="btn" href="#cotizador">Diseñar y cotizar</a><a class="btn o" href="#trabajos">Ver trabajos</a></div><a class="lu" href="#ubicacion"><span class="pin"><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 1C5.900 1 1 5.900 1 12c0 7.500 11 17 11 17s11-9.500 11-17C23 5.900 18.100 1 12 1z"/><circle cx="12" cy="12" r="4.500"/></svg></span><span><b>Visítanos en Santo Domingo</b><small>Ver el mapa y cómo llegar</small></span></a></div>
 <div class="esc"><svg aria-hidden="true"><use href="#m"/></svg><canvas id="c-hero" role="img" aria-label="Closet modular en 3D que gira y abre sus puertas"></canvas>
 <div><span class="sw" id="sw-hero"></span><span>Arrastra para girar. <br>Toca para abrir.</span></div></div>
 </section>
+
+<style>
+.lu{display:inline-flex;align-items:center;gap:14px;margin-top:18px;padding:8px 22px 8px 8px;background:#fff;border-radius:99px;text-decoration:none;line-height:1.2;box-shadow:0 0 0 1px var(--linea);transition:box-shadow .2s}.lu:hover{box-shadow:0 0 0 2px var(--org)}.lu b{display:block;font-weight:600}.lu small{font-size:14px;color:var(--gris)}
+.pin{position:relative;flex:none;width:44px;height:44px;border-radius:50%;background:var(--org);display:grid;place-items:center}.pin::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--org);animation:onda 2.400s ease-out infinite}.pin svg{position:relative;width:20px;height:25px;fill:#fff}.pin circle{fill:var(--org)}
+a:hover>.pin svg,a:focus-visible>.pin svg{animation:salto .55s ease-out}
+@keyframes onda{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(1.700);opacity:0}}@keyframes salto{0%{transform:none}35%{transform:translateY(-11px)}65%{transform:none}82%{transform:translateY(-4px)}100%{transform:none}}
+#ubicacion{background:var(--cafe);color:#fff;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.150fr);gap:32px 48px;align-items:center}#ubicacion h2+p{color:#ecd9ca}
+.ir{display:flex;align-items:center;gap:18px;margin-top:28px;padding:14px 26px 14px 14px;border-radius:99px;background:#fff;color:var(--ink);text-decoration:none;font-size:clamp(20px,2.200vw,25px);font-weight:600;line-height:1.15;width:fit-content;max-width:100%;transition:background .2s}.ir:hover{background:#ffe3d1}.ir:active{transform:scale(.98)}.ir small{display:block;font-size:15px;font-weight:400;color:var(--gris);margin-top:2px}.ir .pin{width:60px;height:60px}.ir .pin svg{width:28px;height:35px}
+.uo{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.uo a,.uo button{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:0;border-radius:99px;background:#ffffff1f;color:#fff;font-size:16px;font-weight:500;text-decoration:none}.uo a:hover,.uo button:hover{background:#ffffff3a}#ubicacion :focus-visible{outline-color:#fff}
+.mp{position:relative;height:clamp(340px,40vw,480px);border-radius:10px;overflow:hidden;background:#efe4d7;color:var(--ink)}.mp iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.mp>a{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:16px;text-align:center;font-weight:600;padding:20px}
+.vm{position:absolute;left:12px;bottom:26px;display:flex;background:#fff;border-radius:99px;padding:4px;box-shadow:0 1px 6px #0004}.vm button{border:0;background:none;border-radius:99px;min-height:44px;padding:6px 18px;font-size:15px;font-weight:500}.vm [aria-pressed=true]{background:var(--org);font-weight:600}
+@media(max-width:760px){#ubicacion{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="b" id="ubicacion"><div><h2>Visítanos en Santo Domingo</h2><p>Ven a conversar sobre tu proyecto. Trae las medidas o una foto de tu espacio.</p>
+<a class="ir" href="https://www.google.com/maps/dir/?api=1&amp;destination=-0.260636,-79.170166" target="_blank" rel="noopener"><span class="pin"><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 1C5.900 1 1 5.900 1 12c0 7.500 11 17 11 17s11-9.500 11-17C23 5.900 18.100 1 12 1z"/><circle cx="12" cy="12" r="4.500"/></svg></span><span>Cómo llegar<small>Abre la ruta en Google Maps</small></span></a>
+<div class="uo"><a href="https://waze.com/ul?ll=-0.260636,-79.170166&amp;navigate=yes" target="_blank" rel="noopener">Abrir en Waze</a><a href="https://wa.me/?text=Ubicaci%C3%B3n%20de%20Modla%3A%20https%3A%2F%2Fmaps.app.goo.gl%2FLo6faFgrREp545jr8" target="_blank" rel="noopener">Compartir por WhatsApp</a><button id="u-cop">Copiar enlace</button></div></div>
+<div class="mp"><a href="https://maps.app.goo.gl/Lo6faFgrREp545jr8" target="_blank" rel="noopener"><span class="pin"><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 1C5.900 1 1 5.900 1 12c0 7.500 11 17 11 17s11-9.500 11-17C23 5.900 18.100 1 12 1z"/><circle cx="12" cy="12" r="4.500"/></svg></span>Ver Modla en Google Maps</a><iframe id="mapa" title="Mapa de Google con la ubicación de Modla" loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=-0.260636,-79.170166&amp;z=17&amp;hl=es&amp;t=m&amp;output=embed"></iframe><div class="vm" role="group" aria-label="Tipo de mapa"><button data-m="m" aria-pressed="true">Mapa</button><button data-m="k" aria-pressed="false">Satélite</button></div></div></section>
+<script>{const v=document.querySelector('.vm');v.onclick=e=>{const b=e.target.closest('button');if(!b)return;v.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x==b));const m=document.getElementById('mapa');m.src=m.src.replace(/&t=./,'&t='+b.dataset.m)};const c=document.getElementById('u-cop');c.onclick=async()=>{try{await navigator.clipboard.writeText('https://maps.app.goo.gl/Lo6faFgrREp545jr8');c.textContent='Enlace copiado'}catch(e){c.textContent='No se pudo copiar'}setTimeout(()=>c.textContent='Copiar enlace',2500)}}</script>
 
 <style>
 .gm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 20px;margin-top:36px}
@@ -189,7 +207,7 @@ footer{background:#fff;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:cen
 <details><summary>¿Veo el diseño antes de que fabriquen?</summary><p>Sí. Primero recibes el modelo 3D para revisarlo y aprobarlo. Consulta la forma de pago y el plazo de entrega junto con tu cotización.</p></details>
 <details><summary>¿Hacen envíos fuera de Santo Domingo?</summary><p>Sí, a nivel nacional. El costo depende del destino y del tamaño del mueble.</p></details></div></section>
 <section class="b" id="contacto"><h2>Hablemos de tu proyecto</h2><p>Escríbenos con una foto de tu espacio y sus medidas aproximadas.</p>
-<div class="co"><a href="https://wa.me/593987909106" target="_blank" rel="noopener"><span>WhatsApp</span>098 790 9106</a><a href="https://wa.me/593988674985" target="_blank" rel="noopener"><span>WhatsApp</span>098 867 4985</a><a href="https://www.instagram.com/modla_sd/" target="_blank" rel="noopener"><span>Instagram</span>@modla_sd</a><a href="mailto:modla.mobiliario@gmail.com"><span>Correo</span>modla.mobiliario@gmail.com</a><a href="https://maps.app.goo.gl/UApgyjoAorwKsjLu9" target="_blank" rel="noopener"><span>Ubicación</span>Santo Domingo, Ecuador</a><a href="#cotizador"><span>Cotizador</span>Diseña tu mueble en 3D</a></div></section>
+<div class="co"><a href="https://wa.me/593987909106" target="_blank" rel="noopener"><span>WhatsApp</span>098 790 9106</a><a href="https://wa.me/593988674985" target="_blank" rel="noopener"><span>WhatsApp</span>098 867 4985</a><a href="https://www.instagram.com/modla_sd/" target="_blank" rel="noopener"><span>Instagram</span>@modla_sd</a><a href="mailto:modla.mobiliario@gmail.com"><span>Correo</span>modla.mobiliario@gmail.com</a><a href="https://maps.app.goo.gl/Lo6faFgrREp545jr8" target="_blank" rel="noopener"><span>Ubicación</span>Santo Domingo, Ecuador</a><a href="#cotizador"><span>Cotizador</span>Diseña tu mueble en 3D</a></div></section>
 </main>
 <footer><svg width="176" height="168" role="img" aria-label="Modla, Diseño Mobiliario"><use href="#lg"/></svg><p>Diseño de mobiliario. Muebles de melamina a medida en Santo Domingo, Ecuador.</p></footer>
 <a class="fl" href="https://wa.me/593987909106?text=Hola%20Modla%2C%20quiero%20informaci%C3%B3n%20sobre%20un%20mueble." target="_blank" rel="noopener" aria-label="Escribir a Modla por WhatsApp"><svg width="32" height="32"><use href="#wa"/></svg></a>
