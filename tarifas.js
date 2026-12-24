@@ -1,24 +1,17 @@
-/* TARIFAS DEL COTIZADOR DE MODLA, en dólares.
-   Cambia solo los números. Usa punto para los decimales (12.50) y no borres las comas.
-   IMPORTANTE: estos valores son de ejemplo. Reemplázalos por los precios reales. */
+/* TARIFAS DE MODLA, en dólares por metro cuadrado o metro lineal.
+   Cambia solo los números. Usa punto para los decimales (170.50) y no borres las comas.
+
+   Cómo se calcula:
+   - Muebles de más de 1 m de alto: ancho x alto = metros cuadrados.
+   - Muebles de hasta 1 m de alto: ancho = metros lineales.
+   - Cocinas: metros lineales de muebles bajos + metros lineales de muebles altos. */
 const TARIFAS = {
-  // Precio por metro de ancho, con el alto y fondo del tamaño mediano
-  base: {
-    closet: 190,
-    cocina: 250,
-    tv: 170,
-    escritorio: 150,
-    repisa: 210,
-    zapatera: 150
+  planes: {
+    color:     { precio: 170, nombre: 'Full color',        detalle: 'Los tonos que elijas, con fondo' },
+    bicolor:   { precio: 155, nombre: 'Bicolor',           detalle: 'Un color y blanco, sin fondo', fondo: false },
+    blanco:    { precio: 140, nombre: 'Blanco con fondo',  detalle: 'Todo en blanco, con fondo' },
+    blancoSin: { precio: 130, nombre: 'Blanco sin fondo',  detalle: 'Todo en blanco, sin fondo', fondo: false }
   },
-  cajon: 18,                 // por cada cajón
-  ledPorMetro: 14,           // por metro de tira LED
-  cierreSuavePorPuerta: 6,   // por cada puerta
-  tirador: {                 // recargo por puerta o cajón
-    barra: 0,
-    negro: 3,
-    perfil: 6
-  },
-  // Rango que ve el cliente: 0.92 = 8 % menos, 1.12 = 12 % más
-  rango: [0.92, 1.12]
+  // 2 = se cobran por separado los muebles bajos y los altos. 1 = un solo metro incluye ambos.
+  filasCocina: 2
 };
